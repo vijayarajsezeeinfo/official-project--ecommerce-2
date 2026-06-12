@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ehcache>
+
+    <!-- Namespace By Code -->
+    <cache
+        name="namespace"
+        maxEntriesLocalHeap="100"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="false" />
+
+    <!-- Namespace List -->
+    <cache
+        name="namespaces"
+        maxEntriesLocalHeap="100"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="false" />
+
+    <!-- User By Code -->
+    <cache
+        name="user"
+        maxEntriesLocalHeap="100"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="false" />
+
+    <!-- User List -->
+    <cache
+        name="users"
+        maxEntriesLocalHeap="100"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="false" />
+
+</ehcache>
